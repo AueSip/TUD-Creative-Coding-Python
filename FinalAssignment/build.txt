@@ -1,0 +1,9 @@
+pyinstaller --noconfirm --onefile ^
+ --add-data "Images;Images" ^
+ --add-data "Music;Music" ^
+ --add-data "Source;Source" ^
+ --add-data "C:\Users\fowle\AppData\Local\Programs\Python\Python313\Lib\site-packages\py5\jars;py5/jars" ^
+ --add-data "C:\Users\fowle\AppData\Local\Programs\Python\Python313\Lib\site-packages\py5\mixins;py5/mixins" ^
+ --add-data "C:\Users\fowle\AppData\Local\Programs\Python\Python313\Lib\site-packages\py5\natives;py5/natives" ^
+ --add-data "C:\Users\fowle\AppData\Local\Programs\Python\Python313\Lib\site-packages\line_profiler;line_profiler"" ^
+ Source/main.py
